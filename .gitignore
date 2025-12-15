@@ -1,0 +1,22 @@
+# --- Python Garbage ---
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# --- C Compiled Binaries (User must compile these themselves) ---
+*.o
+*.so
+*.dll
+*.exe
+*.a
+
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints/
+
+# --- Large Data (Too big for Git) ---
+datasets/
+*.csv
+
+# --- VS Code Settings ---
+.vscode/
